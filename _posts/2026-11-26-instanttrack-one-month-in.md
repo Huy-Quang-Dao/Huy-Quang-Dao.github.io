@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "InstantTrack, one month in: 41 repos and 5 papers"
+title: "InstantTrack, one month in: 53 repos and 8 papers"
 date: 2026-11-26 10:00:00+0700
 description: From 15 minutes to under 3 in six releases, a fork that came back, and the projects that build on InstantTrack.
 tags: instanttrack motion-tracking open-source
@@ -37,7 +37,7 @@ That loop is the main reason I keep the code open and every run logged: someone 
 
 ## Who builds on InstantTrack
 
-Below are the papers that cite InstantTrack and the public repositories I found that build on its code, carry its training recipe to new robots, run it as a backend or baseline, or teach it.
+Below are the papers that cite InstantTrack and the public repositories I found that build on its code, carry its training recipe to new robots, run it as a backend or baseline, or teach it. Outside GitHub and arXiv, [Humanoids Daily](https://www.humanoidsdaily.com/news/supermimic-blinkmimic-xmimic-humanoid-motion-tracking-minutes) covered InstantTrack, BlinkMimic and XMimic on 15 November.
 
 {% include instanttrack_users.liquid %}
 
