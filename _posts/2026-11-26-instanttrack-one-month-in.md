@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "InstantTrack, one month in: 53 repos and 8 papers"
+title: "InstantTrack, one month in: 65 repos and 9 papers"
 date: 2026-11-26 10:00:00+0700
 description: From 15 minutes to under 3 in six releases, a fork that came back, and the projects that build on InstantTrack.
 tags: instanttrack motion-tracking open-source
