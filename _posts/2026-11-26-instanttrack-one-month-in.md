@@ -41,6 +41,17 @@ Below are the papers that cite InstantTrack and the public repositories I found 
 
 {% include instanttrack_users.liquid %}
 
+## On a real robot
+
+Until December, every InstantTrack result was in simulation. In [Physics-Aware Retargeting and Minute-Scale Motion Tracking on a Real Robot](https://arxiv.org/abs/2612.09601) (arXiv 2612.09601, with Le Chuong Nguyen), we took an InstantTrack policy to a real Unitree G1. The idea is to make two things match the hardware: the reference motions and the robot the policy trains on.
+
+- **Reference motions:** we retarget on a model of the G1 that has joint friction and self-collisions. This cuts self-penetrating reference frames from 26.9% to 0.5%.
+- **Training:** InstantTrack trains on a robot model with the same physical effects plus domain randomization. It reaches zero failed clips on all 48 LAFAN1 clips after 9 minutes.
+- **Robustness:** on an independent robot model under perturbations, the policy survives 178 of 180 sim-to-sim runs (165 of 180 with idealized-robot retargeting). With 20 ms of latency it still survives 100% of runs, where the baseline drops to 82%.
+- **Hardware:** the exported policy runs on the G1's onboard computer in 3.9 ms per step. It performed seven LAFAN1 segments on the real robot, including dances and a fight sequence with a jump.
+
+Code, logs and videos are on the [project page](https://huy-quang-dao.github.io/instantTrack/real/). This paper is our own, so it is not counted among the papers that cite InstantTrack above.
+
 ## What's next
 
 Next up is **InstantGMT**: the same training ideas applied to general motion tracking for humanoid teleoperation.
