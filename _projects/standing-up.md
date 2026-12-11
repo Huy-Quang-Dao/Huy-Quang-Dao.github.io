@@ -1,13 +1,13 @@
 ---
 layout: page
 title: Aggressive standing-up
-description: Accepted at Humanoids. Optimized get-up maneuvers for humanoids on diverse terrain.
+description: Oral presentation at Humanoids. Optimized get-up maneuvers for humanoids on diverse terrain.
 img: assets/img/standing-up-card.jpg
 importance: 1
 category: accepted
 ---
 
-**Robust and Optimized Aggressive Standing-Up Maneuvers for Humanoid Robots across Diverse Terrains.** Accepted at the IEEE-RAS International Conference on Humanoid Robots (Humanoids).
+**Robust and Optimized Aggressive Standing-Up Maneuvers for Humanoid Robots across Diverse Terrains.** Accepted as an oral presentation at the IEEE-RAS International Conference on Humanoid Robots (Humanoids).
 
 Chuong Nguyen and Quang Huy Dao contributed equally, with Loc Pham, Truong Nguyen, and Quan Nguyen.
 
