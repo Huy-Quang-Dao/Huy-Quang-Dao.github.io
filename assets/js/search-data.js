@@ -83,6 +83,9 @@ ninja.data = [{
           section: "News",},{id: "news-paper-accepted-at-aescte-q1",
           title: 'Paper accepted at AESCTE (Q1).',
           description: "",
+          section: "News",},{id: "news-both-of-our-humanoids-2026-papers-were-selected-for-oral-presentations-aggressive-standing-up-across-diverse-terrains-and-ukemi-safefall",
+          title: 'Both of our Humanoids 2026 papers were selected for oral presentations: aggressive standing-up...',
+          description: "",
           section: "News",},{id: "projects-introduction-to-reinforcement-learning-cornell",
           title: 'Introduction to Reinforcement Learning (Cornell)',
           description: "study and implement classic Reinforcement Learning algorithms.",
@@ -145,12 +148,12 @@ ninja.data = [{
               window.location.href = "/projects/pickup-momentum/";
             },},{id: "projects-aggressive-standing-up",
           title: 'Aggressive standing-up',
-          description: "Accepted at Humanoids. Optimized get-up maneuvers for humanoids on diverse terrain.",
+          description: "Oral presentation at Humanoids. Optimized get-up maneuvers for humanoids on diverse terrain.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/standing-up/";
             },},{id: "projects-ukemi-safefall",
           title: 'Ukemi-SafeFall',
-          description: "Accepted at Humanoids. Ukemi-inspired falling and recovery.",
+          description: "Oral presentation at Humanoids. Ukemi-inspired falling and recovery.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/ukemi-safefall/";
             },},{id: "projects-x-bfm",
