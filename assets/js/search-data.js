@@ -37,9 +37,9 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-instanttrack-one-month-in-65-repos-and-9-papers",
+        },{id: "post-instanttrack-one-month-in-73-repos-and-11-papers",
         
-          title: "InstantTrack, one month in: 65 repos and 9 papers",
+          title: "InstantTrack, one month in: 73 repos and 11 papers",
         
         description: "From 15 minutes to under 3 in six releases, a fork that came back, and the projects that build on InstantTrack.",
         section: "Posts",
