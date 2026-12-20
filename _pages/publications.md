@@ -4,7 +4,7 @@ permalink: /publications/
 title: Publications
 description: Published work, and manuscripts currently under review. An asterisk marks equal contribution.
 years1: [2025, 2024, 2023]
-years2: [2025,2024, 2023]
+years2: [2026, 2025, 2024, 2023]
 nav: true
 nav_order: 1
 ---

@@ -17,5 +17,21 @@
   code={https://github.com/Huy-Quang-Dao/DHOCBFiMPC4DyEnv.jl},
   journal={Bachelor's Thesis, Hanoi University of Science and Technology},
   preview={diagram_iHOCBF.png},
+  teaser={assets/video/dhocbf/teaser.mp4},
+  website={/projects/iHOCBF/},
+  abstract={A point robot reaches its goal through moving obstacles with iterative MPC and discrete-time high-order control barrier functions (iMPC-DHOCBF). The barrier constraints are linearized around the current prediction, each iteration is a quadratic program solved with OSQP, and the iterations repeat until the predicted trajectory stops changing. Implemented as the Julia package DHOCBFiMPC4DyEnv.jl.},
   selected={false},
+}
+
+@article{dao2026realrobot,
+  title={Physics-Aware Retargeting and Minute-Scale Motion Tracking on a Real Robot},
+  author={Dao, Quang Huy and Nguyen, Le Chuong},
+  journal={arXiv preprint arXiv:2612.09601},
+  year={2026},
+  arxiv={2612.09601},
+  website={https://huy-quang-dao.github.io/instantTrack/real/},
+  preview={real-g1.jpg},
+  teaser={assets/video/real-g1-teaser.mp4},
+  selected={false},
+  abstract={A whole-body motion tracking policy trained in 15 minutes on one GPU runs on a real Unitree G1 when the reference motions and the training robot match the hardware. Physics-aware retargeting on a model with joint friction and self-collisions cuts self-penetrating reference frames from 26.9% to 0.5%. InstantTrack reaches zero failed clips on all 48 LAFAN1 clips after 9 minutes, survives 178 of 180 sim-to-sim runs under perturbations, and keeps 100% survival under 20 ms of latency where the baseline drops to 82%. The exported policy runs onboard in 3.9 ms per step and performed seven LAFAN1 segments on the real robot.}
 }
