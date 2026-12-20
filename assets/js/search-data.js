@@ -37,7 +37,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-instanttrack-one-month-in-73-repos-and-11-papers",
+        },{id: "post-humanoids-2026-two-orals-and-mini-and-m2-in-santa-clara",
+        
+          title: "Humanoids 2026: two orals, and Mini and M2 in Santa Clara",
+        
+        description: "Notes and photos from IEEE-RAS Humanoids 2026, where both of our papers were oral presentations and we brought two VinMotion humanoids.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/humanoids-2026/";
+          
+        },
+      },{id: "post-instanttrack-one-month-in-73-repos-and-11-papers",
         
           title: "InstantTrack, one month in: 73 repos and 11 papers",
         
