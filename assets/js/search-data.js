@@ -121,7 +121,7 @@ ninja.data = [{
               window.location.href = "/projects/citomimic/";
             },},{id: "projects-iterative-dhocbf",
           title: 'iterative DHOCBF',
-          description: "iterative Discrete-time High-order Control Barrier Function (Julia Package)",
+          description: "Safe navigation among moving obstacles with iterative MPC and discrete-time high-order control barrier functions (Julia package).",
           section: "Projects",handler: () => {
               window.location.href = "/projects/iHOCBF/";
             },},{id: "projects-instanttrack",
