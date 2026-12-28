@@ -1,8 +1,8 @@
 # Public GitHub repositories that build on, port, run, benchmark or list InstantTrack.
 # Found with GitHub code search for "instantTrack" / "Huy-Quang-Dao/instantTrack"; each entry was
 # checked by reading the file that mentions it. Star counts are a snapshot taken on `as_of`.
-as_of: 2026-12-19
-forks: 15
+as_of: 2026-12-27
+forks: 14
 
 # Papers and technical write-ups that cite InstantTrack. Quotes are copied from the cited text.
 papers:
@@ -58,6 +58,18 @@ papers:
     venue: arXiv 2612.23596
     url: https://arxiv.org/abs/2612.23596
     quote: "Recent work on model-based humanoid motion tracking (Dao, 2026; Chen, 2026) has demonstrated that Muon (Jordan et al., 2024) can substantially accelerate policy learning. We adopt Muon for all MLPs and observe similar improvements in learning efficiency for perceptive humanoid control."
+  - title: "ShadowMimic: Structured Adaptation of Humanoid Motion Trackers via a Frozen Proprioceptive Predictor"
+    authors: Fangcheng Jin, Yuqi Wang, Xiaoze Yuan, Guodong Yang, Zhengtao Zhang, En Li, Xinran Yu, Hongzheng Sun, Xiaolong Hui, Tianbo Yang, Boqian Liu (Institute of Automation CAS, UCAS, Beijing Institute of Technology)
+    venue: arXiv 2612.29589
+    url: https://arxiv.org/abs/2612.29589
+    quote: "Building on differentiable and model-based RL, recent humanoid trackers including SuperMimic, InstantTrack, BlinkMimic, and DynaMimic train on a single GPU by backpropagating through learned dynamics surrogates."
+    result: "Stage-I baseline on AMASS test300: InstantTrack 93.8% success, SuperMimic 93.6%"
+  - title: "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula"
+    authors: Yen-Jen Wang, Shuying Deng, Haozhe Jiang, S. Shankar Sastry, Haozhi Qi, Pieter Abbeel (UC Berkeley, University of Chicago)
+    venue: arXiv 2612.39768
+    url: https://mimicnow.github.io
+    quote: "as six baselines that we train under the same 15-minute single-GPU budget: SuperMimic, InstantTrack, BlinkMimic, XMimic, ∇PO, and BlinkMimic 2."
+    result: "All 129,514 BONES-SEED clips, 15 min on one RTX 5090: InstantTrack fails 196.6 clips on average, SuperMimic 495.8"
   - title: "Towards Embodied AI with MuscleMimic: Unlocking full-body musculoskeletal motor learning at scale"
     authors: Chengkun Li, Cheryl Wang, Bianca Ziliotto, Merkourios Simos, Jozsef Kovecses, Guillaume Durandau, Alexander Mathis (EPFL, McGill)
     venue: arXiv 2603.25544 (v2)
@@ -76,52 +88,55 @@ groups:
     icon: fa-code-branch
     blurb: Their license notices name InstantTrack as code they derive from, directly or through BlinkMimic.
     repos:
-      - { repo: fuyichen0725/blinkmimic, name: BlinkMimic, stars: 364, note: "G1 tracking in ~3 min; derives directly from InstantTrack" }
-      - { repo: nico-bohlinger/xmimic, name: XMimic, stars: 235, note: "BlinkMimic's trainer rebuilt in JAX; benchmarks InstantTrack v1.3" }
-      - { repo: Roboparty/PartyMimic, name: PartyMimic, stars: 322, note: "Quick, precise, versatile humanoid mimic" }
+      - { repo: fuyichen0725/blinkmimic, name: BlinkMimic, stars: 375, note: "G1 tracking in ~3 min; derives directly from InstantTrack" }
+      - { repo: nico-bohlinger/xmimic, name: XMimic, stars: 258, note: "BlinkMimic's trainer rebuilt in JAX; benchmarks InstantTrack v1.3" }
+      - { repo: Roboparty/PartyMimic, name: PartyMimic, stars: 337, note: "Quick, precise, versatile humanoid mimic" }
       - { repo: wbc-mjlab/wbc-mjlab, name: wbc-mjlab, stars: 187, note: "Universal whole-body tracking in mjlab" }
-      - { repo: Frank-ZY-Dou/ndm-gym, name: NDM Gym, stars: 219, note: "Neural world models; ships a BlinkMimic/InstantTrack algorithm" }
-      - { repo: jyl681/blinkmimic2, name: BlinkMimic 2, stars: 83, note: "One policy for all 129,491 BONES-SEED clips" }
-      - { repo: nico-bohlinger/xsoma, name: XSoma, stars: 57, note: "Rough-terrain velocity tracking in under a minute" }
-      - { repo: RoboticsResearchHubVN/InstantAMP, name: InstantAMP, stars: 59, note: "AMP in 30 min on one RTX 5090" }
+      - { repo: Frank-ZY-Dou/ndm-gym, name: NDM Gym, stars: 224, note: "Neural world models; ships a BlinkMimic/InstantTrack algorithm" }
+      - { repo: jyl681/blinkmimic2, name: BlinkMimic 2, stars: 88, note: "One policy for all 129,491 BONES-SEED clips" }
+      - { repo: nico-bohlinger/xsoma, name: XSoma, stars: 64, note: "Rough-terrain velocity tracking in under a minute" }
+      - { repo: RoboticsResearchHubVN/InstantAMP, name: InstantAMP, stars: 61, note: "AMP in 30 min on one RTX 5090" }
       - { repo: VittorioPastore/m1mic-mlx, name: M1mic-MLX, stars: 31, note: "Train the G1 tracker on a MacBook with MLX" }
       - { repo: ROBOTIS-GIT/cyclo_mjlab, name: cyclo_mjlab, stars: 7, note: "ROBOTIS's mjlab toolkit for their robots" }
       - { repo: fei-yang-wu/RLOpt, name: RLOpt, stars: 6, note: "RL with advanced optimization techniques" }
       - { repo: GTLIDAR/ImitationLab, name: ImitationLab, stars: 27, note: "G1 whole-body trackers in Isaac Lab with Newton/MJWarp" }
-      - { repo: shibaiqian123/UniMimic, name: UniMimic, stars: 7, note: "Multimodal whole-body control for the G1, built on BlinkMimic" }
-      - { repo: DexForce/EmbodiChain, name: EmbodiChain, stars: 253, note: "Embodied-AI platform; ships PartyMimic demos under the InstantTrack license" }
-      - { repo: DollhouseRobotics/super-gpc, name: super-gpc, stars: 117, note: "Code for SuperGPC; its optimizer is derived from InstantTrack" }
-      - { repo: air23zj/macmimic, name: MacMimic (MLX), stars: 33, note: "G1 learns 40 clips in 22 min on a MacBook Pro" }
-      - { repo: fan-ziqi/anymotion, name: AnyMotion, stars: 176, note: "Trajectory optimization plus world-model tracking; its mimic code derives from InstantTrack" }
-      - { repo: seerier/CanonMimic, name: CanonMimic, stars: 5, note: "Zero-shot motion tracking on unseen robots, derived through BlinkMimic" }
+      - { repo: shibaiqian123/UniMimic, name: UniMimic, stars: 8, note: "Multimodal whole-body control for the G1, built on BlinkMimic" }
+      - { repo: DexForce/EmbodiChain, name: EmbodiChain, stars: 268, note: "Embodied-AI platform; ships PartyMimic demos under the InstantTrack license" }
+      - { repo: DollhouseRobotics/super-gpc, name: super-gpc, stars: 118, note: "Code for SuperGPC; its optimizer is derived from InstantTrack" }
+      - { repo: air23zj/macmimic, name: MacMimic (MLX), stars: 34, note: "G1 learns 40 clips in 22 min on a MacBook Pro" }
+      - { repo: fan-ziqi/anymotion, name: AnyMotion, stars: 211, note: "Trajectory optimization plus world-model tracking; its mimic code derives from InstantTrack" }
+      - { repo: seerier/CanonMimic, name: CanonMimic, stars: 7, note: "Zero-shot motion tracking on unseen robots, derived through BlinkMimic" }
       - { repo: TonyInvent/MacMimic, name: MacMimic, stars: 2, note: "OpenSprite humanoid trained on a MacBook Pro" }
+      - { repo: Lain-Ego0/sdog_supermimic, name: sdog_supermimic, stars: 19, note: "Quadruped velocity tracking in mjlab; derives through BlinkMimic" }
+      - { repo: kkmjj0721/HT_Quadruped_mjlab, name: HT_Quadruped_mjlab, stars: 4, note: "Quadruped bounding, get-up and ground rolling; derives through BlinkMimic" }
 
   - id: recipe
     title: Port the training recipe
     icon: fa-flask
     blurb: They carry InstantTrack's ideas (Muon split, policy EMA, no-sync loop, structured world model) to new bodies and simulators.
     repos:
-      - { repo: MyoHub/myosuite, name: MyoSuite, stars: 1330, note: "Musculoskeletal tracking; ships the BlinkMimic-InstantTrack license" }
-      - { repo: HorizonRobotics/HoloMotion, name: HoloMotion, stars: 805, note: "Horizon Robotics; HoloMotion-1.5 takes CUDA-graph capture from InstantTrack" }
+      - { repo: MyoHub/myosuite, name: MyoSuite, stars: 1342, note: "Musculoskeletal tracking; ships the BlinkMimic-InstantTrack license" }
+      - { repo: HorizonRobotics/HoloMotion, name: HoloMotion, stars: 811, note: "Horizon Robotics; HoloMotion-1.5 takes CUDA-graph capture from InstantTrack" }
       - { repo: project-instinct/InstinctLab, name: InstinctLab, stars: 903, note: "Ships an InstantTrack preset for its SuperMimic G1 task, with failure-focused resets" }
-      - { repo: project-instinct/InstinctMJ, name: InstinctMJ, stars: 412, note: "mjlab port of InstinctLab; keeps InstantTrack's failure-focused resets" }
-      - { repo: project-instinct/instinct_rl, name: instinct_rl, stars: 194, note: "Its SuperMimic learner keeps an InstantTrack-style policy EMA" }
+      - { repo: project-instinct/InstinctMJ, name: InstinctMJ, stars: 417, note: "mjlab port of InstinctLab; keeps InstantTrack's failure-focused resets" }
+      - { repo: project-instinct/instinct_rl, name: instinct_rl, stars: 195, note: "Its SuperMimic learner keeps an InstantTrack-style policy EMA" }
       - { repo: noeira/noeira, name: noeira, stars: 14, note: "Physical-AI stack in Mojo; offers InstantTrack's fast-training options" }
-      - { repo: Motphys/Uni-SuperMimic, name: Uni-SuperMimic, stars: 333, note: "SuperMimic on UniLab; follows InstantTrack's Muon split" }
+      - { repo: Motphys/Uni-SuperMimic, name: Uni-SuperMimic, stars: 334, note: "SuperMimic on UniLab; follows InstantTrack's Muon split" }
       - { repo: kaibohex/muscle-supermimic, name: muscle-supermimic, stars: 65, note: "3.9 h to 1.8 h on MS-Human-700 with the InstantTrack recipe" }
-      - { repo: kkmjj0721/quadruped_supermimic, name: quadruped_supermimic, stars: 49, note: "World-model tracking for the Go2 quadruped" }
+      - { repo: kkmjj0721/quadruped_supermimic, name: quadruped_supermimic, stars: 52, note: "World-model tracking for the Go2 quadruped" }
+      - { repo: sailab-ai/NablaPO, name: ∇PO, stars: 122, note: "UC Davis RL library; its structured world model follows InstantTrack's" }
 
   - id: run
     title: Run, benchmark or reproduce it
     icon: fa-gauge-high
     blurb: InstantTrack as a backend, a baseline or a policy on a real robot stack.
     repos:
-      - { repo: sailab-ai/NablaMimic, name: ∇Mimic, stars: 257, note: "UC Davis; InstantTrack v1.4 is the paper's world-model baseline" }
+      - { repo: sailab-ai/NablaMimic, name: ∇Mimic, stars: 266, note: "UC Davis; InstantTrack v1.4 is the paper's world-model baseline" }
       - { repo: IoET-y/robot-skill-factory, name: robot-skill-factory, stars: 76, note: "Uses InstantTrack as its training backend, with patches" }
       - { repo: basicv8vc/modded-supermimic, name: modded-supermimic, stars: 2, note: "G1 speedrun benchmark; InstantTrack v1.4 baseline" }
       - { repo: GaohRyan/supermimic-g1-harry, name: supermimic-g1-harry, stars: 3, note: "G1 reproduction with stairs; compares against and patches InstantTrack" }
       - { repo: LyrineYang/unionmimic, name: unionmimic, stars: 1, note: "Visuotactile world models; times BlinkMimic against InstantTrack v1.2" }
-      - { repo: Imbernoulli/fantastic-ml, name: FantasticML, stars: 108, note: "Agent benchmark; InstantTrack is a reference method in its humanoid task" }
+      - { repo: Imbernoulli/fantastic-ml, name: FantasticML, stars: 112, note: "Agent benchmark; InstantTrack is a reference method in its humanoid task" }
       - { repo: hkhoa239/mimic, name: hkhoa239/mimic, stars: 0, note: "Converts InstantTrack checkpoints to XMimic and times InstantTrack v1.3 on an H100" }
       - { repo: ETHRoboticsClub/v1-walk-demo, name: ETHRC V1 walk demo, stars: 0, note: "ETH Robotics Club humanoid runs an InstantTrack policy in the browser" }
       - { repo: zzw705140-cpu/instanttrack-Repro, name: InstantTrack-Repro, stars: 0, note: "End-to-end reproduction of InstantTrack" }
@@ -131,28 +146,27 @@ groups:
     icon: fa-book-open
     blurb: Curated indexes and tutorials that teach or track InstantTrack.
     repos:
-      - { repo: datawhalechina/every-embodied, name: every-embodied, stars: 4801, note: "Datawhale course: a chapter on InstantTrack and BlinkMimic speed-ups" }
-      - { repo: ImChong/Robotics_Notebooks, name: Robotics Notebooks, stars: 1072, note: "Robotics wiki with an InstantTrack entity page" }
-      - { repo: miao-org/awesome-supermimic, name: awesome-supermimic, stars: 705, note: "Curated SuperMimic implementations" }
-      - { repo: vergilshawn/Awesome-Humanoid-Robot-Learning, name: Awesome Humanoid Robot Learning, stars: 44, note: "Paper digest that summarizes what InstantTrack added" }
-      - { repo: hu-zlatan/embodied-ai-radar, name: embodied-ai-radar, stars: 16, note: "Bilingual embodied-AI map; lists BlinkMimic as built on InstantTrack" }
+      - { repo: datawhalechina/every-embodied, name: every-embodied, stars: 4852, note: "Datawhale course: a chapter on InstantTrack and BlinkMimic speed-ups" }
+      - { repo: ImChong/Robotics_Notebooks, name: Robotics Notebooks, stars: 1156, note: "Robotics wiki with an InstantTrack entity page" }
+      - { repo: miao-org/awesome-supermimic, name: awesome-supermimic, stars: 715, note: "Curated SuperMimic implementations" }
+      - { repo: vergilshawn/Awesome-Humanoid-Robot-Learning, name: Awesome Humanoid Robot Learning, stars: 45, note: "Paper digest that summarizes what InstantTrack added" }
+      - { repo: hu-zlatan/embodied-ai-radar, name: embodied-ai-radar, stars: 18, note: "Bilingual embodied-AI map; lists BlinkMimic as built on InstantTrack" }
       - { repo: Renkunzhao/legged-daily, name: legged-daily, stars: 29, note: "Legged-robotics notes; summarizes ∇Mimic's comparison with InstantTrack" }
       - { repo: bjrobotnewbie/RobotNewbieDocs, name: RobotNewbieDocs, stars: 9, note: "Beginner robotics docs" }
       - { repo: QinnyuLan/SuperMimicCarnival, name: SuperMimicCarnival, stars: 3, note: "Index of verified SuperMimic reproductions" }
+      - { repo: LambdaHumanoid/Awesome-SuperSONIC, name: Awesome-SuperSONIC, stars: 33, note: "SuperSONIC resource list; compares InstantTrack's training time" }
 
 # Smaller forks-of-forks and personal experiments that also credit InstantTrack.
 more:
   - UNITYIIPP/partymimic
   - EchoXuK/Supermimc-CarryBox
   - Hammer591/exo-mimic
-  - GWinfinity/cloud-robotics-sim
   - enffft/supermimic
   - doublenuo/Notes-Atlas
   - Hadrien-Cornier/hadrien-cornier.github.io
   - vcmman/1nrobotics-site
   - DynamiX-Ark/mimic_portal
   - luckylhf/Dex-BlinkMimic-29axis
-  - Iris152/supermimic-SPI-go2
   - lyove-zju/PartyGPC
   - TonyInvent/mac-gpc
   - CesarLiu/smimic-ext
@@ -170,3 +184,8 @@ more:
   - xyls999/xyls-supermimic-dog
   - Green-Fr0g/z_MJ
   - anonimous071/Uni-SuperMimic
+  - EchoXuK/Latent_DAgger
+  - MengzhenWang123/PartyParkour
+  - lozforlife120/awesome-supermimic
+  - cxr0726/SuperMimic-Reproduced-jaka
+  - RDW-Labz/game-backends

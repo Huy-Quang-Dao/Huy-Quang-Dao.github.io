@@ -16,6 +16,13 @@ MiniMotion is a compact humanoid built to do the moves that are hard to fake: le
   MiniMotion. <a href="https://www.youtube.com/watch?v=0mSTzB2-krI">Watch on YouTube</a>.
 </div>
 
+<div class="embed-responsive embed-responsive-16by9 z-depth-1 mt-4">
+  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/CQ2X8j2bPSc" title="MiniMotion - Unstoppable" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<div class="caption">
+  <em>MiniMotion - Unstoppable</em>. <a href="https://www.youtube.com/watch?v=CQ2X8j2bPSc">Watch on YouTube</a>.
+</div>
+
 ## What it can do
 
 The public reel, *MiniMotion from Zero to Hero*, runs through a stack of skills rather than a single stunt:
