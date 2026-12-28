@@ -48,9 +48,9 @@ ninja.data = [{
             window.location.href = "/blog/2026/humanoids-2026/";
           
         },
-      },{id: "post-instanttrack-one-month-in-73-repos-and-11-papers",
+      },{id: "post-instanttrack-one-month-in-80-repos-and-13-papers",
         
-          title: "InstantTrack, one month in: 73 repos and 11 papers",
+          title: "InstantTrack, one month in: 80 repos and 13 papers",
         
         description: "From 15 minutes to under 3 in six releases, a fork that came back, and the projects that build on InstantTrack.",
         section: "Posts",
